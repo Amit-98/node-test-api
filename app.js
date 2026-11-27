@@ -9,6 +9,7 @@ import path from 'path';
 
 const app = express();
 
+
 app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
@@ -119,4 +120,4 @@ if (!process.env.NETLIFY && process.env.NODE_ENV !== 'production') {
   app.listen(PORT_CONFIG, () => {
     console.log(`Server is running on port ${PORT_CONFIG}`);
   });
-}
+}
