@@ -19,8 +19,8 @@ const contactUs = async (req, res, next) => {
             const tasks = [_commonMethods.sendEmail(adminMail)];
 
             if (req.body.email) {
-            const userMail = _template.userAutoReply(req.body);
-            tasks.push(_commonMethods.sendEmail(userMail));
+                const userMail = _template.userAutoReply(req.body);
+                tasks.push(_commonMethods.sendEmail(userMail));
             }
 
             await Promise.all(tasks);
